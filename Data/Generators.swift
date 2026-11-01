@@ -1,7 +1,7 @@
 import Foundation
 
 /// Local, seeded question generators. A generated question's ID is `g.<kind>.<difficulty>.<seed>`,
-/// so the exact same question can be rebuilt from the ID alone (used by spaced review).
+
 enum GeneratorKind: String, CaseIterable {
     case mul, pct, frac, prob, ev, est, seq
 }
