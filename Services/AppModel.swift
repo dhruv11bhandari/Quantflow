@@ -12,6 +12,8 @@ struct Banner: Identifiable {
 
 /// App-wide store: owns the persisted `SaveData`, applies the pure game logic to it, and saves after every change.
 /// Persistence is a single Codable JSON blob in UserDefaults — fully local, no network.
+
+
 final class AppModel: ObservableObject {
     @Published private(set) var save: SaveData
     @Published var banner: Banner? = nil
