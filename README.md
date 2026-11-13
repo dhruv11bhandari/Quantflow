@@ -2,6 +2,7 @@
 
 QuantFlow is an offline-first SwiftUI app for practicing quantitative finance and probability. It is packaged as an iOS Swift Playground and targets iOS 17 or later.
 
+
 ## What it includes
 
 - Adaptive practice questions with answer validation and scoring
